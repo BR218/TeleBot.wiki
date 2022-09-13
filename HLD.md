@@ -1,4 +1,5 @@
-# This is high level design for the TeleBot, This design for development purpose only
+# TeleBot High Lavel Design
+**This design for development purpose only**
 ## Abilities
 
 1. Pip instalable package
