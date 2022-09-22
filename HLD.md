@@ -13,10 +13,11 @@
 9. Manual chat (UI Module)
 10. Chatbot (AI Mdule)
 
-```mermaid
+<!-- ## Project structure -->
+
+<!-- ```mermaid
 classDiagram
-    Animal <-- Duck
-    Animal <-- Fish
+
     Animal <-- Zebra
     
     class Animal{
@@ -26,7 +27,7 @@ classDiagram
         +mate()
     }
     
-    class Duck{
+    class TeleBot{
       +String beakColor
       +swim()
       +quack()
@@ -42,4 +43,4 @@ classDiagram
       +run()
     }
 
-```
+``` -->
