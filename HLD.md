@@ -13,9 +13,49 @@
 9. Manual chat (UI Module)
 10. Chatbot (AI Mdule)
 
+## Framework folder structure
+
+    TeleBot
+      core
+        templates
+      plugins
+      main.py
+
+## Features
+
+1. Command line tool for project generation
+2. Command line tool for mmanagement
+
+
+## Commands
+1. `telebot init project_name` it will initialize a project
+
+## Project folder structure
+
+    project_name
+      settings
+        setting.py
+        config
+        .key
+      handlers
+        command
+        forms
+        text
+      modules
+      main.py
+      .gitignore
+
+### `settings`
+All bot related setting should be there
+It may contain more thes 2 files
+#### `config`
+All bot related data and secrets will be in this file
+#### `.key`
+This is the key file to decryept secrets in config
+
 <!-- ## Project structure -->
 
-<!-- ```mermaid
+```mermaid
 classDiagram
 
     Animal <-- Zebra
@@ -43,4 +83,4 @@ classDiagram
       +run()
     }
 
-``` -->
+```
